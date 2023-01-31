@@ -10,3 +10,8 @@ Is it worth the time, given the small amount of parameters and their intuitivene
 
 # Multi-patterns
 I reckon that most of the time users will want several instances of the plugin. Would it be preferable to just embed that possibility in the plugin? And if so, what form should it take?
+
+# Other plugin formats
+Because there are musicians out there that work on other platforms, it would be useful for them to have the plugin in a format they can understand. Two that I have in mind are VST and AU.
+
+Unfortunately, I don't have the knowledge nor the platforms to face that task, so this is a call for help, for people that could lend a hand with that.
